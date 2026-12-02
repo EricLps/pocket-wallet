@@ -12,7 +12,7 @@ public interface ChavePixRepository extends JpaRepository<ChavePix, UUID> {
 
     boolean existsByChave(String chave);
 
-    Optional<Conta> findByChave(String chave);
+    Optional<ChavePix> findByChave(String chave);
 
     List<ChavePix> findChavesByContaId(UUID contaID);
 
