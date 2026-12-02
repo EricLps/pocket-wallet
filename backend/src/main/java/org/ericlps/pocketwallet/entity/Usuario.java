@@ -46,7 +46,7 @@ public class Usuario {
         this.senhaHash = senhaHash;
     }
 
-    private String formatarEmail(String email) {
+    public static String formatarEmail(String email) {
 
         String emailFormatado = email.toLowerCase();
 
@@ -60,7 +60,7 @@ public class Usuario {
 
     }
 
-    private String formatarCpf(String cpf) {
+    public static String formatarCpf(String cpf) {
 
         String cpfFormatado = cpf.replaceAll("[^0-9]", "");
 
