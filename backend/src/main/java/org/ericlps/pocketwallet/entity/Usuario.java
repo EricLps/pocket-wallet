@@ -3,6 +3,7 @@ package org.ericlps.pocketwallet.entity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.validator.constraints.br.CPF;
 
 import java.time.Instant;
 import java.util.UUID;
@@ -24,6 +25,7 @@ public class Usuario {
     @Column(name = "nome", nullable = false, length = 100)
     private String nome;
 
+    @CPF(message = "CPF inválido")
     @Column(name = "cpf", nullable = false, length = 11, unique = true)
     private String cpf;
 
